@@ -1,0 +1,22 @@
+{
+  "base": "multi-fresh",
+  "source": "joint-feedback",
+  "model": "assets/opt",
+  "seed": 9632741,
+  "keys": [
+    10015748,
+    10028093
+  ],
+  "green_key": "multi-9632741",
+  "fresh": true,
+  "options": {
+    "canonical_guard": [
+      1.6,
+      false,
+      true
+    ]
+  },
+  "clean_test_seed": 9632744,
+  "lexicon_style": "casefold",
+  "corpus": "wikitext-103-raw-train-0.parquet"
+}

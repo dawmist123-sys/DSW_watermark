@@ -1,0 +1,12 @@
+{
+  "model": "assets/opt",
+  "source": "wikitext-103-raw-train-0.parquet",
+  "reference": "textseal-main",
+  "seed": 75294,
+  "green_key": "crop-edit-hybrid-3",
+  "copula_keys": [
+    1512917,
+    1525262
+  ],
+  "copula_key": 1512917
+}

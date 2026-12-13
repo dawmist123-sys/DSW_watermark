@@ -1,0 +1,20 @@
+{
+  "source": "joint-feedback",
+  "keys": [
+    428829,
+    441174
+  ],
+  "green_key": "multi-45822",
+  "seed": 45822,
+  "rho": 0.98,
+  "hybrid_bias": 0.92,
+  "lengths": [
+    30,
+    50,
+    80
+  ],
+  "fpr": [
+    0.01,
+    0.05
+  ]
+}
